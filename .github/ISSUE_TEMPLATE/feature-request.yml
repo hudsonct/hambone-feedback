@@ -1,0 +1,54 @@
+name: Suggest a feature
+description: Something you would like Hambone Games to do.
+labels:
+  - "kind: feature"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Anyone can read what you write here, and your GitHub name is shown with it. Leave out anything personal.
+
+        No GitHub account, or something private? Email hambone@hudsonct.com instead.
+  - type: textarea
+    id: what_you_want
+    attributes:
+      label: What you want to do
+      description: What are you trying to get done on the site or in the app?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What would it help with, or what gets in the way today?
+    validations:
+      required: false
+  # Game and platform are text boxes, not drop-down lists: a link can fill in a text box, and GitHub does not fill in a list.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: "Skyrim, Fallout 4, Starfield, Another game's page, or Not about a game."
+    validations:
+      required: false
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: "Xbox, PlayStation 5, Website in a browser, iPhone or iPad app, or Android app."
+    validations:
+      required: false
+  - type: input
+    id: page
+    attributes:
+      label: The page it came from
+      description: "Such as /load-orders. Leave it empty if there is none."
+    validations:
+      required: false
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: "Filled in when you open this from Account, under Help and legal. Otherwise leave it empty."
+    validations:
+      required: false

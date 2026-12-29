@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Write to us privately
+    url: https://hambonegames.com/support
+    about: For anything you do not want public, or if you would rather use email. The Support page has the address.
+  - name: A problem with a mod itself
+    url: https://creations.bethesda.net/en
+    about: A mod that crashes, looks wrong or does not work is for its author. Tell them on the mod's own page.

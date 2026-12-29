@@ -1,0 +1,27 @@
+[
+  { "name": "kind: bug", "color": "d73a4a", "description": "Something does not work the way it should" },
+  { "name": "kind: feature", "color": "0e8a16", "description": "Something the site or the app should do" },
+
+  { "name": "game: skyrim", "color": "1d76db", "description": "About Skyrim" },
+  { "name": "game: fallout-4", "color": "1d76db", "description": "About Fallout 4" },
+  { "name": "game: starfield", "color": "1d76db", "description": "About Starfield" },
+  { "name": "game: other", "color": "1d76db", "description": "About another game's page" },
+
+  { "name": "platform: xbox", "color": "5319e7", "description": "On Xbox" },
+  { "name": "platform: playstation-5", "color": "5319e7", "description": "On PlayStation 5" },
+  { "name": "platform: web", "color": "5319e7", "description": "The website in a browser" },
+  { "name": "platform: ios", "color": "5319e7", "description": "The iPhone or iPad app" },
+  { "name": "platform: android", "color": "5319e7", "description": "The Android app" },
+
+  { "name": "area: load-orders", "color": "c5def5", "description": "Mods, load orders, warnings, sharing and ready-made orders" },
+  { "name": "area: game-pages", "color": "c5def5", "description": "The game library and the other games' pages" },
+  { "name": "area: collections", "color": "c5def5", "description": "Collections" },
+  { "name": "area: hambone-chat", "color": "c5def5", "description": "Asking Hambone and its answers" },
+  { "name": "area: account", "color": "c5def5", "description": "Sign in, account, settings and privacy controls" },
+  { "name": "area: app", "color": "c5def5", "description": "The iPhone, iPad and Android apps themselves" },
+  { "name": "area: site", "color": "c5def5", "description": "Everything else: navigation, look, pages about the site" },
+
+  { "name": "needs-info", "color": "fbca04", "description": "A question has been asked and is waiting for an answer" },
+  { "name": "duplicate", "color": "cfd3d7", "description": "Already reported elsewhere" },
+  { "name": "third-party-mod", "color": "e4e669", "description": "The problem is in a mod itself, for its author" }
+]

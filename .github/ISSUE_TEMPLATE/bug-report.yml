@@ -1,0 +1,80 @@
+name: Report a bug
+description: Something on Hambone Games does not work the way it should.
+labels:
+  - "kind: bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Anyone can read what you write here, and your GitHub name is shown with it. Leave out anything personal.
+
+        No GitHub account, or something private? Email hambone@hudsonct.com instead.
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: Say what you saw. A picture helps, but check it shows nothing personal.
+    validations:
+      required: true
+  - type: textarea
+    id: what_you_expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What you did, in order, so we can try it too.
+      placeholder: |
+        1. Open ...
+        2. Press ...
+        3. See ...
+    validations:
+      required: false
+  # Game and platform are text boxes, not drop-down lists: a link can fill in a text box, and GitHub does not fill in a list.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: "Skyrim, Fallout 4, Starfield, Another game's page, or Not about a game."
+    validations:
+      required: false
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: "Xbox, PlayStation 5, Website in a browser, iPhone or iPad app, or Android app. Change it if the problem is on your console."
+    validations:
+      required: false
+  - type: input
+    id: page
+    attributes:
+      label: The page
+      description: "The page you were on, such as /load-orders. Change it if it is wrong."
+    validations:
+      required: false
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: "Filled in when you open this from Account, under Help and legal. Otherwise leave it empty."
+    validations:
+      required: false
+  - type: input
+    id: load_order_link
+    attributes:
+      label: Shared load order link (optional)
+      description: "Only if the problem is with a load order. Anyone who reads this report can open that link, so stop sharing the order, or make a new link, once it is no longer needed."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: "There is nothing personal in this report: no real name, address, password, payment details, save file, or a gamertag I want kept private."
+          required: true
+        - label: This is about Hambone Games (the website or the app), not about a mod itself.
+          required: true
